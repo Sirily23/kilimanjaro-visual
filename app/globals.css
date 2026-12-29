@@ -472,9 +472,8 @@ button {
     transform: none;
   }
   .boot-poster {
-    object-fit: contain;
-    object-position: center;
-    background: #071016;
+    object-fit: cover;
+    object-position: 50% 54%;
   }
   .map-controls {
     right: 12px;
