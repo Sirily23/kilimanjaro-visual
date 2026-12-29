@@ -464,14 +464,17 @@ button {
     bottom: 204px;
   }
   .route-playback {
+    z-index: 7;
     right: 12px;
-    bottom: 108px;
+    bottom: 170px;
     left: 12px;
     width: auto;
     transform: none;
   }
   .boot-poster {
-    object-position: 50% 54%;
+    object-fit: contain;
+    object-position: center;
+    background: #071016;
   }
   .map-controls {
     right: 12px;
